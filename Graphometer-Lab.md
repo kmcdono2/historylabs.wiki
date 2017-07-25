@@ -1,4 +1,4 @@
-**Innovations in Mapping **
+**Innovations in Mapping**
 **Graphometer Lab**
 **2/5/16**
 
